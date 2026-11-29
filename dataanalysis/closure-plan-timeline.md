@@ -12,7 +12,7 @@ takeaways:
 
 # Notes
 ## February 12, 2024
-[D65 Financial Analysis 2-24](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6406086)
+[D65 Financial Analysis 2-24](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6406086)<br>
 Grossi recommends a two phase budget reduction plan, first focused on staffing and building utilization given Foster School coming online. 
 
 We have met Grossi's Phase 1 recommendations. Grossi's $5-6M target matches the SDRP Phase 1 target. Grossi recommends to reduce the number of facilities but does not provide a target in terms of cost or number of facilities. Closing Kingsley and Bessie Rhodes to support the Foster opening does just this.
@@ -39,7 +39,7 @@ D65 in 2026 has not met Grossi's Phase 2 recommendations. Further school reducti
 >   - Consider issuing available limited bonds (DSEB bonds) to address major capital needs once a long-term facilities plan has been developed.
 
 ## March 11, 2024
-[Budget Balance Strategies_3.8.24](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6406174)
+[Budget Balance Strategies_3.8.24](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6406174)<br>
 Superintendent Angel Turner authored a memo that aligns closely with Grossi's February 12 recommendations, and reinforces that the district will begin implementing these recommendations. It describes the $5-6M reduction target and phased approach. 
 
 The phrasing around school closures is interesting: "While consolidation will undoubtedly be extremely difficult, declining student enrollment will provide the opportunity to take decisive action to stabilize the district’s financial operations without adversely impacting student learning opportunities."
@@ -47,17 +47,17 @@ The phrasing around school closures is interesting: "While consolidation will un
 No insight is provided into why student enrollment is declining, and phrasing it as an "opportunity" feels insensitive.
 
 ## April 15, 2024
-[April 15, 2024 FY25 Budget Reduction Plan Presentation](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6406253)
+[April 15, 2024 FY25 Budget Reduction Plan Presentation](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6406253)<br>
 Identifies steps taken to implement the Phase 1 reductions, with $7.37M in total estimated budget reductions. 
 
 ## August 5, 2024
-[D65 Budget Update - FY25 (8.5.24)](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6406565)
+[D65 Budget Update - FY25 (8.5.24)](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6406565)<br>
 FY24 unaudited results are in with revenue coming in 0.3% under budget and spending 4.3% over budget. Phase 1 savings are now $6.49M ($4.7M salaries and benefits, $1.79M other). In April they were $7.37M ($5.1M and $2.27M). The staff cuts are the same (10 administration, 9 central office, 21 teachers), but the savings dropped by about $880K with no explanation.
 
 The overspend was identified as mostly not due to salaries. Transportation, special education and tuition account for about $8.4M of the $7.9M net overrun. Those costs don't depend on how many school buildings are open.
 
 ## September 3, 2024
-[Financial Best Practices Presentation II](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6406588) 
+[Financial Best Practices Presentation II](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6406588) <br>
 Grossi recommends school closures as item 2 of a 6-step reduction plan, along with reducing non-classroom staff, prioritizing projects in the master facilities plan, evaluating cost effectiveness of special education and transportation, and re-bidding major contractual services.
 
 > 1. Staff reduction plan
