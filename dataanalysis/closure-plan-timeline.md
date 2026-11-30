@@ -88,6 +88,20 @@ Grossi recommends school closures as item 2 of a 6-step reduction plan, along wi
 > 6. Re-bid major contractual services in the District.
 > - Closely review all major contracts and make recommendations around contracts that should be rebid.
 
+## September 30, 2024
+In a Request for Proposal (RFP) dated October 2024, the district identifies they are seeking School Consolidation and School Closure Consulting Services. While the 6 items from Grossi's proposed plan are listed, the primary service sought is identifying schools for closure. The only deliverable requested is a facility closure plan.
+
+Bidders had to show "Deficit Reduction, School Consolidation/Closure Consulting" experience in three or more districts, but the RFP asked for no evidence or deliverables in special education finance, transportation routing, capital or bond planning, or procurement — the areas that drove the FY24 overspend (transportation, special education, out-of-district tuition and contracts). The one area with little connection to that overspend, buildings, got the only detailed instructions and a predetermined result.
+
+> Overview:
+> The project will entail a robust stakeholder engagement plan that includes brainstorming ideas, seeking input and feedback, along with an analysis of proposed recommendations for proposing the closure and/or modification of schools and their programming. This analysis is intended to identify the most suitable properties for closure and possible sale and to identify the most feasible, beneficial and acceptable solutions that maximize programming for our students.
+>
+> Scope of Services:
+> The professional services firm selected as a result of this RFP will help facilitate stakeholder engagement opportunities, support the development of recommendations regarding school closure and/or consolidation based on various data points, and provide an analysis of proposed solutions as part of the District’s deficit reduction framework. This includes reducing staffing levels, matching district footprint to student enrollment levels, funding major capital needs, identifying efficiencies in individualized education and transportation services, and re-bidding contracts.
+
+## December 9, 2024
+[D65 Presentation - SDRP for December 9, 2024 (1)](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6406687)<br>
+The first time the three SDRP Phases are mentioned.
 
 # Template
 Opening paragraph: the question, the data, and the answer in plain words.
