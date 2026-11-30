@@ -153,6 +153,15 @@ caveats. Write a blockquote whose first line is a bold label, then `{: .note}` o
 - Corrections are never silent: fix the text, then add a dated `Correction` note saying what
   changed. Add `updated:` to the front matter.
 - A plain blockquote (no `{: .note}`) is for quoting someone else, e.g. a District document.
+- Don't use a note as a label (reading time, "Part 1"): notes are red, and red means our
+  comments. For a reading-time label under a section heading, use the black `.readtime` label:
+
+```markdown
+## The deck, slide by slide
+
+Reading time · about 10 minutes
+{: .readtime}
+```
 
 ### 3.3 Colour
 
