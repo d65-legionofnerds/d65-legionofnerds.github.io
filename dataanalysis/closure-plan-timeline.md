@@ -10,7 +10,49 @@ takeaways:
   - "Second finding."
 ---
 
-# Notes
+# Closure recommendations over time
+At the November 16 board meeting, [Mya Wilkins listed the "experts in finance and superintendents"](https://youtu.be/HfOqIk58AuE?t=13228) who have recommended closing schools:
+1. Dr. Grossi (consultant with Illuminate)
+2. Dr. Turner (superintendent)
+3. Ms. Mitchell (CFO)
+4. Dr. Harkin (consultant with SCS)
+5. Mr. Miller (CFO)
+6. Dr. Witherspoon (superintendent)
+7. Dr. Grossi "again" (consultant with Illuminate)
+8. "our auditors" (unclear who this is)
+
+A lot has happened since the original Dr. Grossi analysis in February 2024, and it's worth going back to check the record to see what was recommended when.
+
+## 1. Dr. Grossi (consultant with Illuminate)
+Dr. Grossi recommended steps to be taken in February and September 2024. September's recommendation was a 6-step plan.
+
+
+## 2. Dr. Turner (superintendent)
+Superintendent Angel Turner authored a memo that aligns closely with Grossi's February 12 recommendations in language and themes, and reinforces that the district will begin implementing these recommendations. It is not clear that this was her independent assessment and it is likely she was following Dr. Grossi's prior recommendation.
+
+## 3. Ms. Mitchell (CFO)
+
+## 4. Dr. Harkin (consultant with SCS)
+This was not an independent recommendation. Dr. Harkin’s work came in response to an RFP published September 30 that specifically sought services to “support the development of recommendations regarding school closure”. The district specifically asked for consultants who would recommend closing schools.
+
+Even so, one consultant applicant ([New Schools K-12](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6396177){:target="_blank"}) specifically recommended against closing schools, and provided approaches to running smaller schools so that "no additional savings would come from a school closure".
+
+## 5. Mr. Miller (CFO)
+
+## 6. Dr. Witherspoon (superintendent)
+
+
+## 7. Dr. Grossi "again" (consultant with Illuminate)
+November 9: "It's reasonable to consider having less buildings...it wasn't up to me to say what needed to be cut to get to the balanced budget, I just was involved in quantifying the magnitude of what needed to be done and then I left it to the administration and the community to take it from there."
+
+
+## 8. "our auditors" (unclear who this is, Meristem?)
+
+
+
+
+
+# Timeline
 ## February 12, 2024
 [D65 Financial Analysis 2-24](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6406086){:target="_blank"}<br>
 Grossi recommends a two phase budget reduction plan, first focused on staffing and building utilization given Foster School coming online. 
@@ -100,24 +142,26 @@ Bidders had to show "Deficit Reduction, School Consolidation/Closure Consulting"
 > Scope of Services:
 > The professional services firm selected as a result of this RFP will help facilitate stakeholder engagement opportunities, support the development of recommendations regarding school closure and/or consolidation based on various data points, and provide an analysis of proposed solutions as part of the District’s deficit reduction framework. This includes reducing staffing levels, matching district footprint to student enrollment levels, funding major capital needs, identifying efficiencies in individualized education and transportation services, and re-bidding contracts.
 
+## October 28, 2024
+RFP respondents are in and their materials were presented to the board. 
+
+While school closure services were explicitly sought, one consultant, [New School K-12](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6396177){:target="_blank"}, specifically recommended against school closures.
+
+> As enrollment declines, it is common for districts to find that some of its schools are underutilized and underutilized schools can raise the per pupil cost of educating a student and place added pressure on the budget. Sometimes, key services and supports are cut due to the higher costs associated with have more schools than needed. For this reason, it can seem logical that when budgets are tight, that closing schools is a prudent financial step.
+>
+> Having studied school closure efforts in more than 50 districts and having advised many districts on the issue, our experience and research suggests a different path forward. In reality, it is extremely hard to close a school. More than 90% of attempts fail, often leading to massive political pushback from stakeholder, a replacement of the board, fired superintendents, reduced community support for the schools, and the end of civil discourse in town. When school closings do take place, they often save little money, because political compromise is needed to garner sufficient support, often wiping out much of the financial benefit.
+>
+> New Solutions K12 believes that school closures should only be considered after all other options have been explored and implemented. We also have pioneered an approach to mitigate the need for school closures. In this approach, we seek approaches that allow the district to run underutilized schools in a cost effective manner, thus allowing small schools to operate on a similar per pupil cost as schools at full capacity. If this can be achieved, and often it can, then no additional savings would come from a school closure. This provides the benefit of right sizing without the hardship and angst of closing a school. Key strategies to be investigated include:
+> * Enrollment driven staffing formulas that reduce staffing as enrollment is reduced.
+> * The use of shared, partial FTE or part time staff so that staffing costs decrease as enrollment drops.
+> * Grade reconfiguration so that typical class sizes can more easily be maintained.
+> * Flexible enrollment boundaries or open seat school choice to help reduce below target class sizes.
+> * Sister schools to reduce leadership and administrative costs.
+
 ## December 9, 2024
 [D65 Presentation - SDRP for December 9, 2024 (1)](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6406687){:target="_blank"}<br>
 The first time the three SDRP Phases are mentioned.
 
-# Template
-Opening paragraph: the question, the data, and the answer in plain words.
-**<mark>The one sentence that carries the main finding.</mark>**
-
-## Timeline
-
-| Date | Who | What they recommended | Source |
-|---|---|---|---|
-| | | | |
-
-## What this can't tell us
-
-...
-
-## Sources
-
-- ...
+## November 9, 2026
+[School Board Meeting, 2:26:00](https://youtu.be/xaG2Iv5dVrk?t=8760)
+Dr. Grossi states: "It's reasonable to consider having less buildings...it wasn't up to me to say what needed to be cut to get to the balanced budget, I just was involved in quantifying the magnitude of what needed to be done and then I left it to the administration and the community to take it from there."
