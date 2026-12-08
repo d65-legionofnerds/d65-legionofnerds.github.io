@@ -1,16 +1,17 @@
 ---
-title: "Who recommended closing schools, and when"
+title: "Who recommended closing schools?"
 date: 2026-11-29
 topic: closures
 type: analysis
-summary: "One or two plain sentences: what we looked at and what we found."
+summary: "The board has cited eight experts as recommending school closures, going back to February 2024. In reality, one expert recommended closures, and the rest followed along."
 published: false
 takeaways:
   - "First finding, as a full sentence, with the same numbers as the page."
   - "Second finding."
 ---
 
-# Closure recommendations over time
+# Who recommended closing schools?
+
 At the November 16 board meeting, [Mya Wilkins listed the "experts in finance and superintendents"](https://youtu.be/HfOqIk58AuE?t=13228) who have recommended closing schools:
 1. Dr. Grossi (consultant with Illuminate)
 2. Dr. Turner (superintendent)
@@ -21,16 +22,16 @@ At the November 16 board meeting, [Mya Wilkins listed the "experts in finance an
 7. Dr. Grossi "again" (consultant with Illuminate)
 8. "our auditors" (unclear who this is)
 
-A lot has happened since the original Dr. Grossi analysis in February 2024, and it's worth going back to check the record to see what was recommended when.
+Given that the board is leaning heavily on these experts' recommendations, it's worth refreshing on exactly what each one advised, and when.
 
 ## 1. Dr. Grossi (consultant with Illuminate)
-Dr. Grossi recommended steps to be taken in February and September 2024. September's recommendation was a 6-step plan.
-
+Dr. Grossi recommended steps to be taken in [February](#february-12-2024) and [September](#september-3-2024) 2024. The February recommendation proposed two rounds of reductions, and September's recommendation built on this to provide a 6-step plan.
 
 ## 2. Dr. Turner (superintendent)
 Superintendent Angel Turner authored a memo that aligns closely with Grossi's February 12 recommendations in language and themes, and reinforces that the district will begin implementing these recommendations. It is not clear that this was her independent assessment and it is likely she was following Dr. Grossi's prior recommendation.
 
 ## 3. Ms. Mitchell (CFO)
+Tamara Mitchell did present alongside Dr. Grossi in [September 2024](#september-3-2024), but her presentation focused on the implementation of specific financial controls to cap spending. She did not recommend school closures.
 
 ## 4. Dr. Harkin (consultant with SCS)
 This was not an independent recommendation. Dr. Harkin’s work came in response to an RFP published September 30 that specifically sought services to “support the development of recommendations regarding school closure”. The district specifically asked for consultants who would recommend closing schools.
@@ -44,7 +45,6 @@ Even so, one consultant applicant ([New Schools K-12](https://meetings.boardbook
 
 ## 7. Dr. Grossi "again" (consultant with Illuminate)
 November 9: "It's reasonable to consider having less buildings...it wasn't up to me to say what needed to be cut to get to the balanced budget, I just was involved in quantifying the magnitude of what needed to be done and then I left it to the administration and the community to take it from there."
-
 
 ## 8. "our auditors" (unclear who this is, Meristem?)
 
@@ -129,6 +129,18 @@ Grossi recommends school closures as item 2 of a 6-step reduction plan, along wi
 >
 > 6. Re-bid major contractual services in the District.
 > - Closely review all major contracts and make recommendations around contracts that should be rebid.
+
+[Financial Best Practices Presentation I](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6406587){:target="_blank"}<br>
+
+On September 3, 2024 Dr. Grossi and Tamara Mitchell also presented a set of financial controls to be implemented. None of these were recommendations for school closures.
+
+1. Monthly financial reporting: Post monthly financial statements on a public dashboard, compared to the budget and to the same point last year.
+2. Timely recording: Post revenues and pay expenses on time and on a consistent schedule.
+3. Budget controls: Require a supervisor's approval to go over budget, and train staff on monitoring budgets.
+4. Accounts payable: End the extra monthly pay runs that skipped approvals, and have the Board approve bills before they're paid.
+5. Position control: Set staffing levels based on student enrollment and educational goals.
+6. P-cards: Cut down to five department-level cards with lower limits, more documentation and a written manual.
+7. Contract approval: Review every contract thoroughly, and have the Board vote on all contracts over $25,000.
 
 ## September 30, 2024
 [SDRP Consulting Services RFP](../assets/SDRP%20Consulting%20Services%20RFP.pdf){:target="_blank"}<br>
