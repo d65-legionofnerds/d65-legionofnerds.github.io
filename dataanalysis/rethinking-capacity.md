@@ -1,18 +1,22 @@
 ---
-title: "Room to serve: counting D65's capacity for how schools work now"
+title: "Bringing students back in district could save nearly as much as closing a school"
 date: 2026-12-07
 topic: buildings
 type: analysis
-summary: "D65 serves a larger share of students with IEPs than its peers, with more specialists who need rooms. Yet its seat counts now give each student less classroom space than its own 2011 rules did."
+summary: "Working draft. D65 serves a larger share of students with IEPs than its peers, with more specialists who need rooms. Yet its seat counts now give each student less classroom space than its own 2011 rules did."
 dek: "Modern education takes more space than a seats-per-classroom count assumes. Comparing D65 with districts that serve fewer students with IEPs can set the wrong expectation."
 image: /assets/img/lead/rethinking-capacity.png
-image_alt: "Line chart of the share of students with IEPs, 2021-22 to 2025-26: District 65 rises from 15.6% to 19.3%, tied for highest of 19 districts, while the median of 18 peer districts goes from 14.8% to 15.6%."
-image_source: dataanalysis/assets/capacity_iep_trend.html
+image_alt: "Bar chart, marked DRAFT: tuition and transportation per outplaced student in 2025 dollars, $73K in FY19 to $97K in FY23, vs. our estimate of $29K per student to serve students in district, a gap of up to $68K per student."
+image_source: dataanalysis/assets/capacity_outplacement.html
 takeaways:
   - "19.3% of D65 students had an IEP in 2025-26, up from 15.6% in 2021-22. The peer median went from 14.8% to 15.6%."
   - "In the same regular classrooms, the District's 2026 rule counts 15% more seats than its 2011 rules: 41 sq ft per seat instead of 47."
   - "If about a quarter of outplaced students (16) could be served in district, D65 could save roughly $0.8 million to $1.1 million a year (our estimate)."
 ---
+
+> **Draft · working document · Dec. 8, 2026**
+> This piece is still being checked and revised. Numbers and wording may change before it is final. Corrections and comments are welcome.
+{: .note}
 
 D65 is being measured against districts that serve fewer students with additional needs, using seat counts that give each student less room than the District itself allowed in 2011. Both can make D65's buildings look emptier than they are in daily use. (An IEP, or Individualized Education Program, is a student's written plan for special education services.)
 **<mark>D65 serves a larger share of students with IEPs than almost any peer district, and the specialists who support them need rooms that a simple seats-per-classroom count leaves out.</mark>**
