@@ -1,5 +1,5 @@
 ---
-title: "Bringing students back in district could save nearly as much as closing a school"
+title: "Serving more students in district could save nearly as much as closing a school"
 date: 2026-12-07
 topic: buildings
 type: analysis
@@ -11,36 +11,35 @@ image_source: dataanalysis/assets/capacity_outplacement.html
 takeaways:
   - "19.3% of D65 students had an IEP in 2025-26, up from 15.6% in 2021-22. The peer median went from 14.8% to 15.6%."
   - "In the same regular classrooms, the District's 2026 rule counts 15% more seats than its 2011 rules: 41 sq ft per seat instead of 47."
-  - "If about a quarter of outplaced students (16) could be served in district, D65 could save roughly $0.8 million to $1.1 million a year (our estimate)."
+  - "If D65 built in-district services for about 16 students a year who would otherwise be placed outside (about a quarter of placements), it could save roughly $0.8 million to $1.1 million a year (our estimate)."
 ---
 
 > **Draft · working document · Dec. 8, 2026**
 > This piece is still being checked and revised. Numbers and wording may change before it is final. Corrections and comments are welcome.
 {: .note}
 
-D65 is being measured against districts that serve fewer students with additional needs, using seat counts that give each student less room than the District itself allowed in 2011. Both can make D65's buildings look emptier than they are in daily use. (An IEP, or Individualized Education Program, is a student's written plan for special education services.)
-**<mark>D65 serves a larger share of students with IEPs than almost any peer district, and the specialists who support them need rooms that a simple seats-per-classroom count leaves out.</mark>**
+Current utilization methods make D65 buildings look emptier than they are, do not reflect modern education, and obscure better opportunities to save. 
+**<mark>D65 serves a larger share of students with IEPs than almost any peer district, and the specialists who support them need rooms that a simple seats-per-classroom count leaves out.</mark>** We cannot directly compare our utilization numbers to other districts because we have different space needs for our students. 
 
 **Special education transportation alone cost D65 about $7.5 million in 2023-24, roughly five times what the District expects to save by closing one school** ($1.4 million to $1.5 million a year). It was about $2.2 million in 2020-21. Both figures are in 2025 dollars ([WestEd special education audit](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6395801), Table 4).
 
 <div class="stats">
   <div class="stat"><b>19.3%</b><p>of D65 students had an IEP in 2025-26 (peer median 15.6%)</p></div>
   <div class="stat"><b>1,649</b><p>D65 students with an IEP or, likely, a 504 plan in 2025-26 (1,147 IEPs). Common supports need room outside the homeroom: pull-out services, small-group and distraction-free spaces, separate testing rooms</p></div>
-  <div class="stat"><b><span class="hl">$0.8M&ndash;$1.1M</span></b><p>net saved a year if 16 outplaced students (about a quarter) are served in district (our estimate). <strong>That is in the range of closing a school:</strong> the District counts $1.4M&ndash;$1.5M a year per closed school, before upkeep of the empty building.</p></div>
+  <div class="stat"><b><span class="hl">$0.8M&ndash;$1.1M</span></b><p>net saved a year if D65 serves in district about 16 students who would otherwise be placed outside (about a quarter of placements; our estimate). <strong>That is in the range of closing a school:</strong> the District counts $1.4M&ndash;$1.5M a year per closed school, before upkeep of the empty building.</p></div>
 </div>
 
 <iframe src="assets/capacity_outplacement.html" width="100%" height="500" frameborder="0" title="Per-student cost of outside placement vs. serving students in district, 2025 dollars"></iframe>
 
-## Education is changing. The space math hasn't caught up.
+## Education is changing. Utilization calculation formulas are relics of the past and don't reflect how we use buildings. 
 
-What the District's plan says, and what it leaves out:
+Re-evaluating D65's plan using the lens of modern education: 
 
 - **"Realign with peer districts."** The District's $2.9 million "District Footprint" savings line (school closures) is framed as realigning with peers ([*A Sustainable Path Forward*, Oct. 13, 2026](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=14549463), p. 9). **But D65 differs from its peers in important ways:** 19.3% of its students have IEPs (peer median 15.6%), and it has more social workers and psychologists per student (1 per 171 and 1 per 334 students, vs. peer medians of 230 and 494; 2025-26 Report Card).
-- **Utilization.** Capacity is counted as classrooms × 24 (District Utilization table, Oct. 7, 2026, posted on the [Financial Sustainability Plan page](https://www.district65.net/about/budget-finance/financial-sustainability-plan)). After closing Lincolnwood and Dewey, K-5 utilization would be **75.7%** ([Oct. 13 presentation](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=14549463), p. 21).
-- **Outplacement costs have run over budget.** Outplacement means placing a student in a school outside D65, usually a specialized day school, with D65 paying tuition and transportation. "Outplaced tuition costs exceeded the FY26 budget by approximately $1.5 million," and "transportation and special education remain significant areas of financial risk" ([FY27 Final Budget Memo, Sept. 28, 2026](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=14472808), pp. 1 and 9).
-- **The District already wants services in house.** Its plan counts a **$500,000** "outplace tuition reduction" and $350,000 from bringing outside-agency services in house, calling for "expanding in-district student service capacity" ([Oct. 13 presentation](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=14549463), p. 30). **But with two closures, it may not have the rooms or the staff to do it.** Our count finds the Nov. 6 plan short of rooms once special education gets space (section 3), and the same plan cuts **$1,265,000** in "special education certified and classified staffing" ([FY28 Public Financial Plan Summary](https://www.district65.net/fs/resource-manager/view/55bd0183-9274-4e14-94c8-f541c937fcf9)). Students who can't be served in district are placed outside, at about $97,000 each (see "Another way to save" below).
+- **Utilization.** Capacity is counted as classrooms × 24 (District Utilization table, Oct. 7, 2026, posted on the [Financial Sustainability Plan page](https://www.district65.net/about/budget-finance/financial-sustainability-plan)). After closing Lincolnwood and Dewey, K-5 seat utilization would be **75.7%** ([Oct. 13 presentation](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=14549463), p. 21). However, this **fails to capture the additional services provided in-school and risks putting the district in a postion to not meet legally mandated student needs**
+- **The District already wants services in house.** Its plan counts a **$500,000** "outplace tuition reduction" and $350,000 from bringing outside-agency services in house, calling for "expanding in-district student service capacity" ([Oct. 13 presentation](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=14549463), p. 30). **But with two closures, it may not have the rooms or the staff to do it.** Our count finds the Nov. 6 plan short of rooms once special education gets space (section 3), and the same plan cuts **$1,265,000** in "special education certified and classified staffing" ([FY28 Public Financial Plan Summary](https://www.district65.net/fs/resource-manager/view/55bd0183-9274-4e14-94c8-f541c937fcf9)). Students who can't be served in district are placed outside, at about $97,000 each (see "Another way to save" below). 
 
-It is hard to reduce space and bring more special education services in house at the same time. A district with more students with IEPs needs more room per student, not less. **D65 already has sufficient space.** With no closures, its 14 K-8 schools have about 66 classrooms beyond today's homerooms plus 71 small-group rooms (our count, Oct. 1, 2026): the space that services and returning students need. Keeping them lets the District start bringing students back now and arrive at the possible November 2028 facilities referendum ([Oct. 13 presentation](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=14549463)) with a tested plan in hand.
+It is hard to reduce space and bring more special education services in house at the same time. A district with more students with IEPs needs more room per student, not less. **D65 currently has sufficient space.** With no closures, its 14 K-8 schools have about 66 classrooms beyond today's homerooms plus 71 small-group rooms (our count, Oct. 1, 2026): the space that services and new in-district programs need. Keeping them lets the District start building those programs now and prepare for the possible November 2028 facilities referendum ([Oct. 13 presentation](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=14549463)). 
 
 ## 1. More students need services
 
@@ -69,9 +68,9 @@ It is hard to reduce space and bring more special education services in house at
 
 ## 2. We're giving each student less room just as teaching needs more of it
 
-**<mark>In the same classrooms, the 2026 rule counts 15% more seats than the 2011 rules did: 41 square feet per seat instead of 47.</mark>** D65 has used three capacity rules in 15 years, and both newer ones fit more students into the same rooms than the 2011 rule did. The 2026 rule also counts rooms as small as 550 sq ft, which the 2011 rule didn't count.
+**<mark>In the same classrooms, the 2026 rule counts 15% more seats than the 2011 rules did: 41 square feet per seat instead of 47.</mark>** D65 has used three capacity rules in 15 years, and both newer ones fit more students into the same rooms than the 2011 rule did. This means that there's less room for small group work, active learning exercises, or individualized learning. 
 
-Classrooms used to be built around one teacher and rows of desks. Now more of the day happens in small groups, with co-teachers and specialists, and in intervention time outside the homeroom:
+Classrooms used to be built around one teacher and rows of desks. Now more of the day happens in small groups, with co-teachers and specialists, and in intervention time outside the homeroom which all require space. Additionally, co-teachers and specialists aren't included in capacity counts. 
 
 - **More students with IEPs learn in general classes.** Nationally, 67% of students served under the federal special education law (IDEA) spent at least 80% of the day in general classes in fall 2022, up from 61% in fall 2012 ([NCES Fast Facts](https://nces.ed.gov/fastfacts/display.asp?id=59)). That means more adults and more small-group work in the regular classroom.
 - **Schools say space shapes what they can offer.** A July 2026 federal review found the number of students with IEPs in general classes for much of the day rose 25% from 2012-13 to 2023-24. Officials in the districts it visited, including in Illinois, named school facilities among the factors that decide where a student is served ([GAO-26-107814](https://www.gao.gov/products/gao-26-107814)).
@@ -126,9 +125,8 @@ We started with each school's 2027-28 classes, sized to the District's own guide
 
 Who moves where: Lincolnwood's STEP program goes to Orrington. We used 25 students, a parent's count the District hasn't confirmed. The rest of Lincolnwood goes to Willard. Dewey's whole two-way immersion strand, about 105 kids, goes to Lincoln, as the District plans.
 
-One estimate to flag: the District doesn't publish how many specialists work at each school. We took Dewey's staffing (about 9.5 full-time staff for 50 students with IEPs) and scaled it to each school's IEP count.
+One estimate to flag: the District doesn't publish how many specialists work at each school. We took Dewey's staffing (about 9.5 full-time staff for 50 students with IEPs) and scaled it to each school's IEP count. Does the district count this information and evaluate the actual space needs for students? Unclear. 
 
-For comparison, with no closures the 14 K-8 schools today have about 66 classrooms beyond their homerooms plus 71 small-group rooms (our count as of Oct. 1, 2026). That is the room the services above would use, and closing two schools would reduce it.
 
 Sources: District Nov. 6, 2026 boundary proposal (impact.district65.net), our enrollment and section model, and the [Financial Sustainability Plan](https://www.district65.net/about/budget-finance/financial-sustainability-plan) page.
 
@@ -142,7 +140,7 @@ The case above is about space. This part is about money: savings that use the ro
 
 ### Serve more students in district
 
-D65 used to meet more of these needs in house: 47 students were placed outside the District in fall 2019 (Opening of Schools report), compared with 82 to 86 a year from 2022-23 to 2024-25 (WestEd audit). Since then, costs have climbed: tuition and transportation per outplaced student jumped in FY2022, and special education transportation tripled from 2020-21 to 2022-23, after inflation. We found no District analysis of whether students' needs are being met better now.
+D65 used to meet more of these needs in house: 47 students were placed outside the District in fall 2019 (Opening of Schools report), compared with 82 to 86 a year from 2022-23 to 2024-25 (WestEd audit). Since then, costs have climbed: tuition and transportation per outplaced student jumped in FY2022, and special education transportation tripled from 2020-21 to 2022-23, after inflation. We found no District analysis of whether students' needs are being met better now. Bringing back students will require time and space. Rather than transferring students back, we can plan and build up capacity to reduce the need to outplace additional students in the future. 
 
 <iframe src="assets/capacity_outplacement.html" width="100%" height="500" frameborder="0" title="Tuition and transportation per outplaced student, FY2019 to FY2023, vs. estimated in-district cost per student, 2025 dollars"></iframe>
 
@@ -153,13 +151,13 @@ D65 used to meet more of these needs in house: 47 students were placed outside t
 - **FY2023:** 80 students at about $96,700 each in 2025 dollars ($91,154 at the time), about **$7.7 million** (District ESSA report).
 - **FY2026:** outplaced tuition plus the Park School share was about **$8.3 million**, and tuition ran $1.5 million over budget.
 - **Students placed outside D65:** 60, 82, 86 and 82 from 2021-22 to 2024-25; 67 in October 2025 (WestEd audit).
-- **The District's FY28 plan** already counts on $500,000 less outplaced tuition.
+- **The District's FY28 plan** already counts on $500,000 less outplaced tuition without clear support or a plan to do so.
 
-**What bringing students back could save (our estimate):**
+**What serving more students in district could save (our estimate):**
 
-D65 can't serve every student it places outside: some need residential, medical or highly specialized programs. We assume **15% to 30%** could return, based on D65's own record. District staff told the WestEd auditors that 10 outplaced students *began* moving back into D65 schools in 2023-24 and another 10 in 2024-25, about 12% of those placed. That is a start, not a finished return: total placements barely moved, from 86 to 82, and we found no report of how many of those students stayed. Twenty more returning would put D65 back at its fall 2019 level (47 placed, vs. 67 in October 2025) ([WestEd audit](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6395801), Table 3 and p. 16).
+This is about building services for the future, not about moving students who are placed outside today. As D65 adds in-district programs, fewer students would need an outside placement in the first place. Not every student can be served in district: some need residential, medical or highly specialized programs. We assume **15% to 30%** of placements could be served in district instead, based on D65's own record. District staff told the WestEd auditors that 10 outplaced students *began* moving back into D65 schools in 2023-24 and another 10 in 2024-25, about 12% of those placed, which shows D65 can serve some of these students itself. Total placements barely moved, from 86 to 82. Serving about 20 more students in district would put D65 near its fall 2019 level (47 placed, vs. 67 in October 2025) ([WestEd audit](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6395801), Table 3 and p. 16).
 
-| Students who return | Share | Classrooms needed | Tuition avoided | Staff cost | **Net savings a year** |
+| Students served in district instead | Share | Classrooms needed | Tuition avoided | Staff cost | **Net savings a year** |
 |---:|---:|---:|---:|---:|---:|
 | 10 | 15% | 2 | $0.76M to $0.97M | $0.46M | **$0.3M to $0.5M** |
 | **16** | **24%** | **2** | **$1.2M to $1.5M** | **$0.46M** | **$0.8M to $1.1M** |
@@ -167,7 +165,7 @@ D65 can't serve every student it places outside: some need residential, medical 
 
 **<mark>That is in the range of closing an elementary school.</mark>** The District's plan counts $1,416,954 a year for closing Lincolnwood and $1,480,065 for Dewey, gross ([FY28 Public Financial Plan Summary](https://www.district65.net/fs/resource-manager/view/55bd0183-9274-4e14-94c8-f541c937fcf9); the $2.9 million "District Footprint" line in the [Oct. 13 presentation](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=14549463), p. 9). Those are gross figures: a closed building that isn't sold still costs money to keep up. Closures also unsettle school communities. In Foster's first year, families requested and the District approved 100 transfers out, the most of any school and about 37% of all approved transfers; 68 were in grades 3-5. The District listened to those families, and its own report reads the requests as families "prioritizing continuity and familiarity" ([SY27 Enrollment Update, May 18, 2026](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6407313)). Community matters to D65 families, and every closure asks some of them to start over. Research points the same way. After Chicago's 2013 closures, students and staff described "a period of mourning" as long-standing social ties were cut, and displaced students' test scores dropped in the year the closures were announced: about 1.5 months behind in reading and 2 in math, with the math gap lasting four years ([UChicago Consortium on School Research, 2018](https://consortium.uchicago.edu/publications/school-closings-chicago-staff-and-student-experiences-and-academic-outcomes)). Earlier Consortium work found that how displaced students fare depends mostly on the quality of the school they move to ([2009](https://consortium.uchicago.edu/publications/when-schools-close-effects-displaced-students-chicago-public-schools)). And the projected savings may not fully show up. When we tracked last year's Kingsley and Bessie Rhodes closures line by line, the FY27 budget showed between &minus;$0.19 million and +$0.68 million of the $2.9 million the District projected ([Did closing Kingsley and Bessie Rhodes save money?](closure-savings.html)).
 
-**The District's plan brings students back while reducing rooms.** Its FY28 plan counts $500,000 less outplaced tuition while closing two schools. Bringing students back takes space.
+**The District's plan expands in-district services while reducing rooms.** Its FY28 plan counts $500,000 less outplaced tuition and $350,000 from bringing outside-agency services in house, while closing two schools. Building those services takes space.
 
 **What we'd need per classroom:** 1 special education teacher, 2 aides and half a social worker, about **$230,000 a year** at the District's own FY28 plan rates ($83,000 per certified and $53,000 per classroom aide position, salary plus benefits). Plus **a room**: 8 students per class, or 13 with a full-time aide, under the Illinois rule for students in special education most of the day.
 
