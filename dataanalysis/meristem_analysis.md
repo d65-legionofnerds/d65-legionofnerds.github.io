@@ -1,7 +1,8 @@
 ---
 title: "Meristem's review checked the paperwork, not the plan. It still points to a referendum."
 date: 2026-12-09
-topic: finance
+topic: budget
+published: false
 type: analysis
 summary: "Draft. The biggest finding: D65 will need a referendum whether or not it closes schools now. Meristem set out to vet assumptions but mostly checked the math, and flagged several areas where costs could run higher than predicted."
 dek: "Even with both closures, the projection Meristem reviewed shows deficits from FY30. Meristem says only a tax rate referendum can change that."
