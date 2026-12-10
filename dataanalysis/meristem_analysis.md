@@ -68,7 +68,7 @@ The strongest passage in the report comes in the executive summary, where Merist
 
 A referendum is needed because costs outpace revenue, even with limited additional one-time funds like proceeds from a building sale. From FY29 on, spending grows 3.3% to 5.4% a year, pushed up by benefits rising about 10% a year (health and dental costs are assumed to climb 12% a year). Revenue grows 0.5% to 3.1%, and state aid doesn't grow at all (pp. 17, 19). The new money is small or one-time: Meristem calls the TIF revenue "very modest" (p. 6), says "it would be imprudent to assume anything more than $250,000" from Ryan Field (p. 12) and describes the building sales as "one-time revenue" (p. 13).
 
-Meristem still backs the plan. Its differences with management "would not meaningfully move the needle on the direction of the analysis or the need for the plan," it writes, while warning that "No plan is a guarantee of its outcome" (p. 4) and that "the final outcome is likely to be different from that predicted" (p. 7).
+Meristem's findings are not an endorsement of the plan. They warn that "No plan is a guarantee of its outcome" (p. 4) and that "the final outcome is likely to be different from that predicted" (p. 7).
 
 The District's Dec. 8 statement to the RoundTable says reserves peak in FY29 and fall to about 46 days of spending by FY32, below both the 25% minimum and the 90-day goal. Board members were asking the same question on Nov. 16. Vice President Chris Van Nostrand asked whether a referendum "might be the way to go," and President Nichole Pinkard asked whether the District could get through FY32 "without some form of… large-scale additional revenue."
 
