@@ -1,24 +1,25 @@
 ---
 title: "Who recommended closing schools?"
-date: 2026-11-29
+date: 2026-12-10
 topic: closures
 type: analysis
 summary: "The board has cited eight experts as recommending school closures, going back to February 2024. In reality, one expert recommended closures, and the rest followed along."
 published: false
 takeaways:
-  - "First finding, as a full sentence, with the same numbers as the page."
-  - "Second finding."
+  - "Only one expert independently recommended to close schools."
+  - "Two external experts discussed closing schools because their scope of work directed them to."
+  - "School closures are not our only option."
 ---
 
 # Who recommended closing schools?
 
 ## Executive Summary
-The board has pointed to eight experts to justify closing more schools, but checking the record against each name shows only one of them, Dr. Grossi, made an independent professional recommendation to close schools, along with five other areas where the district could improve cost efficiency. 
+The board has pointed to eight experts who identified a need to close schools, but checking the record shows only one of them, Dr. Grossi, made an independent professional recommendation to do this. Other experts have followed along the pre-set closure path. Dr. Grossi also recommended five other areas where the district could improve cost efficiency. There are other paths available, and the district should pursue those before repeated rounds of closing schools.
 
-This misstating of history matters for two reasons. First, there are other paths to find efficiencies besides closing schools, and the district should pursue those before closing more. Second, community support lies with neighborhood schools, and the most recent report (Meristem's) says only a referendum, not further cuts, can fix the structural deficit long-term. Closing neighborhood schools risks [losing the community support ](https://forabrighterevanston.org/home/voter-poll/) that referendum would need to pass.
+Closing schools closes doors. It will increase transportation costs, making transportation efficiency harder. Less space makes it harder to effectively deliver clinical services in school, and makes it harder to work to bring outplaced special education students back into the district. And, it may close our only way out - Meristem found that only a referendum can fix the deficit long-term, but closing neighborhood schools risks [losing the community support ](https://forabrighterevanston.org/home/voter-poll/){:target="_blank"} that referendum would need to pass.
 
 ## Analysis
-At the November 16 board meeting, [Mya Wilkins listed the "experts in finance and superintendents"](https://youtu.be/HfOqIk58AuE?t=13228) who have recommended closing schools:
+At the November 16 board meeting, [Mya Wilkins listed the "experts in finance and superintendents"](https://youtu.be/HfOqIk58AuE?t=13228){:target="_blank"} who have recommended closing schools:
 1. Dr. Grossi (consultant with Illuminate)
 2. Dr. Turner (superintendent)
 3. Ms. Mitchell (CFO)
@@ -42,12 +43,12 @@ Tamara Mitchell did present alongside Dr. Grossi in [September 2024](#september-
 ## 4. Dr. Harkin (consultant with School Centered Services (SCS))
 This was not an independent recommendation. Dr. Susan Harkin’s work came in response to an [RFP published September 30](../assets/SDRP%20Consulting%20Services%20RFP.pdf){:target="_blank"} that specifically sought services to “support the development of recommendations regarding school closure”. The district specifically asked for consultants who would recommend closing schools.
 
-Even so, one consultant applicant ([New Schools K-12](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6396177){:target="_blank"}) specifically recommended against closing schools, and provided approaches to running smaller schools such that "no additional savings would come from a school closure".
+Even so, one consultant applicant ([New Solutions K12](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6396177){:target="_blank"}) specifically recommended against closing schools, and provided approaches to running smaller schools such that "no additional savings would come from a school closure".
 
 ## 5. Mr. Miller (CFO)
 Eric Miller has recommended school closures in multiple meetings as he is representing the administration's 2026 proposal. However, he claims closures are needed because Dr. Grossi said they are, when the record shows Dr. Grossi did not say this and in fact recommended several other options.
 
-Miller has never made a statement like "in my experience at District 34 or 69, consolidation achieved X". His basis is always "us" and "our proposal", never citing his own professional judgment from his earlier districts. The decision about which schools to close came from Beardsley's team, built on the SDRP work done before Miller arrived.
+Miller has never made a statement on the success of closing schools citing his own professional judgment from his earlier districts. His basis is always "us" and "our proposal", referencing the administration plan. The decision about which schools to close came from Assistant Superintendent Stacy Beardsley's team, built on the SDRP work done before Miller arrived.
 
 ## 6. Dr. Witherspoon (superintendent)
 Dr. Eric Witherspoon has recommended school closures, repeatedly. He is doggedly supportive of the closure plan.
@@ -83,7 +84,7 @@ D65 in 2026 has not met Grossi's Phase 2 recommendations. Further school reducti
 >   - Closely reexamine operations after Phase I reductions have been implemented to determine if additional reductions can be made without adversely impacting student learning.
 >   - Take a hard look at ways to reduce transportation expenses.
 > - Facility Utilization
->   - Once it has been determined which facilitates will remain operational, a plan should be developed to identify capital needs and wants in those facilities and then create a financing plan to pay for these capital investments.
+>   - Once it has been determined which facilities will remain operational, a plan should be developed to identify capital needs and wants in those facilities and then create a financing plan to pay for these capital investments.
 >   - Consider selling unused facilities and allocate proceeds towards the Master Facilities Plan.
 >   - Consider issuing available limited bonds (DSEB bonds) to address major capital needs once a long-term facilities plan has been developed.
 
@@ -164,7 +165,7 @@ Bidders had to show "Deficit Reduction, School Consolidation/Closure Consulting"
 ## October 28, 2024
 RFP respondents are in and their materials were presented to the board. 
 
-While school closure services were explicitly sought, one consultant, [New School K-12](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6396177){:target="_blank"}, specifically recommended against school closures.
+While school closure services were explicitly sought, one consultant, [New Solutions K12](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6396177){:target="_blank"}, specifically recommended against school closures.
 
 > As enrollment declines, it is common for districts to find that some of its schools are underutilized and underutilized schools can raise the per pupil cost of educating a student and place added pressure on the budget. Sometimes, key services and supports are cut due to the higher costs associated with have more schools than needed. For this reason, it can seem logical that when budgets are tight, that closing schools is a prudent financial step.
 >
@@ -189,17 +190,17 @@ Miller cited three years of cuts led by Grossi (FY24), Harkin (FY25) and Mitchel
 
 ## November 9, 2026
 [School Board Meeting, 2:00:12 to 2:14:24](https://www.youtube.com/watch?v=xaG2Iv5dVrk&t=7212s){:target="_blank"}
-Eric Miller presented the updated proposal, the (alleged) net savings from closing Lincolnwood and Dewey, and fund balance with and without the two closures. He concluded, "it's still very clear to us that this is the right path forward." He said the case rests on "our enrollment, what we've learned from comparable districts, and the recurring funding available."
+Eric Miller presented the updated proposal, the estimated net savings from closing Lincolnwood and Dewey, and fund balance with and without the two closures. He concluded, "it's still very clear to us that this is the right path forward." He said the case rests on "our enrollment, what we've learned from comparable districts, and the recurring funding available."
 
 [School Board Meeting, 2:26:00](https://youtu.be/xaG2Iv5dVrk?t=8760){:target="_blank"}
 Dr. Grossi states: "It's reasonable to consider having less buildings...it wasn't up to me to say what needed to be cut to get to the balanced budget, I just was involved in quantifying the magnitude of what needed to be done and then I left it to the administration and the community to take it from there."
 
-[School Board Meeting, 2:29:07](https://www.youtube.com/watch?v=HfOqIk58AuE&t=8947s){:target="_blank"}
-James Rachlin and Andy Mace said their job was to check that the model calculated correctly, not to evaluate its assumptions. On closures specifically, they said they did not look at the expected result of closing a school; they took it as a given. They agreed they weren't asked whether this was a good or workable plan.
-
 ## November 16, 2026
 [School Board Meeting, 2:28:12](https://www.youtube.com/watch?v=HfOqIk58AuE&t=8892s){:target="_blank"}
 Eric Miller cites Grossi as indicating closures are needed: "According to Rob, we need to... close the recommended number of schools." As we found, Grossi didn't actually say that on 11/9.
+
+[School Board Meeting, 2:29:07](https://www.youtube.com/watch?v=HfOqIk58AuE&t=8947s){:target="_blank"}
+James Rachlin and Andy Mace said their job was to check that the model calculated correctly, not to evaluate its assumptions. On closures specifically, they said they did not look at the expected result of closing a school; they took it as a given. They agreed they weren't asked whether this was a good or workable plan.
 
 [Report to Evanston/Skokie School District 65: Analysis of Financial Sustainability Plan](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=14720825){:target="_blank"}
 This report did not evaluate or recommend whether schools should be closed. It has no discussion regarding school closures. The report states: "The scope of our engagement did not include an evaluation of the administration’s specific decisions to reach its financial sustainability plan goals. Accordingly, we did not investigate or validate the specific underlying actions to be taken or validate their estimated savings to determine whether they were accurately or realistically developed, but took those assumptions as given."
@@ -221,7 +222,7 @@ Page 15:
 * "However, there is still a significant amount of savings by closing the schools. Further, savings from reduced capital maintenance is not included in the analysis. While such costs are unknown, this could be a significant amount."
 
 What it doesn't say:
-* It never recommends closing schools, or not closing them. On p.7: "As before, we do not express an opinion on whether the proposed financial sustainability plan is appropriate or whether the forecasted outcomes are likely to occur."
-* It never models or compares a no-closure scenario. The base case on pp.19–20 is a do-nothing baseline, not "the plan minus closures."
+* It never recommends closing schools, or not closing them (see page 7 quote above).
+* It never models or compares a no-closure scenario. The base case on pages 19–20 is a do-nothing baseline, not "the plan minus closures."
 * It doesn't check whether the 12 certified positions tied to closures will actually go away. It takes that "at face value."
 * It doesn't check this year's actual savings from the Bessie Rhodes and Kingsley closures.
