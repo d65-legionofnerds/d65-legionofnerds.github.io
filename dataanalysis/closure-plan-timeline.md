@@ -22,21 +22,21 @@ At the November 16 board meeting, [Mya Wilkins listed the "experts in finance an
 7. Dr. Grossi "again" (consultant with Illuminate)
 8. "our auditors" (unclear who this is)
 
-Given that the board is leaning heavily on these experts' recommendations, it's worth refreshing on exactly what each one advised, and when.
+Given that the board is leaning heavily on these experts' recommendations, it's worth refreshing on exactly what each one advised, and when. Were school closures confident, independent recommendations by all consultants? Did they recommend any other measures? 
 
 ## 1. Dr. Grossi (consultant with Illuminate)
 Dr. Grossi recommended steps to be taken in [February](#february-12-2024) and [September](#september-3-2024) 2024. The February recommendation proposed two rounds of reductions, and September's recommendation built on this to provide a 6-step plan.
 
 ## 2. Dr. Turner (superintendent)
-Superintendent Angel Turner authored a memo that aligns closely with Grossi's February 12 recommendations in language and themes, and reinforces that the district will begin implementing these recommendations. It is not clear that this was her independent assessment and it is likely she was following Dr. Grossi's prior recommendation.
+Superintendent Angel Turner [authored a memo](#march-11-2024) that aligns closely with Grossi's February 12 recommendations in language and themes, and reinforces that the district will begin implementing these recommendations. It is not clear that this was her independent assessment and it is likely she was following Dr. Grossi's prior recommendation.
 
 ## 3. Ms. Mitchell (CFO)
 Tamara Mitchell did present alongside Dr. Grossi in [September 2024](#september-3-2024), but her presentation focused on the implementation of specific financial controls to cap spending. She did not recommend school closures.
 
 ## 4. Dr. Harkin (consultant with SCS)
-This was not an independent recommendation. Dr. Harkin’s work came in response to an RFP published September 30 that specifically sought services to “support the development of recommendations regarding school closure”. The district specifically asked for consultants who would recommend closing schools.
+This was not an independent recommendation. Dr. Harkin’s work came in response to an [RFP published September 30](../assets/SDRP%20Consulting%20Services%20RFP.pdf){:target="_blank"} that specifically sought services to “support the development of recommendations regarding school closure”. The district specifically asked for consultants who would recommend closing schools.
 
-Even so, one consultant applicant ([New Schools K-12](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6396177){:target="_blank"}) specifically recommended against closing schools, and provided approaches to running smaller schools so that "no additional savings would come from a school closure".
+Even so, one consultant applicant ([New Schools K-12](https://meetings.boardbook.org/Documents/FileViewerOrPublic/1247?file=6396177){:target="_blank"}) specifically recommended against closing schools, and provided approaches to running smaller schools such that "no additional savings would come from a school closure".
 
 ## 5. Mr. Miller (CFO)
 
